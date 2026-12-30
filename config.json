@@ -1,0 +1,16 @@
+{
+  "adVideo": ".html5-video-player.ad-showing video",
+  "skip": ".ytp-skip-ad-button, .ytp-ad-skip-button, .ytp-ad-skip-button-modern",
+  "nag": "ytd-enforcement-message-view-model",
+  "nagBackdrop": "tp-yt-iron-overlay-backdrop",
+  "hide": [
+    "#masthead-ad",
+    "#player-ads",
+    ".ytp-ad-overlay-container",
+    "ytd-ad-slot-renderer",
+    "ytd-in-feed-ad-layout-renderer",
+    "ytd-display-ad-renderer",
+    "ytd-promoted-sparkles-web-renderer",
+    "ytd-banner-promo-renderer"
+  ]
+}
